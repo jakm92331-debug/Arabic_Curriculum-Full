@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">الإملاء والخط والتعبير الكتابي</text>
+  <g filter="url(#s)">
+    <rect x="100" y="150" width="1200" height="220" rx="34" fill="#ffffff"/>
+    <rect x="100" y="410" width="1200" height="220" rx="34" fill="#ffffff"/>
+    <rect x="100" y="670" width="1200" height="190" rx="34" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="215" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#c2410c">الإملاء: الهمزة المتوسطة</text>
+  <text x="1240" y="265" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• ننظر إلى حركة الهمزة وحركة الحرف الذي قبلها، ونكتبها على ما يناسب أقوى الحركتين.</text>
+  <text x="1240" y="308" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تناسب الكسرةَ الياءُ، والضمةَ الواوُ، والفتحةَ الألفُ.</text>
+  <text x="1240" y="475" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#6d28d9">الخط: السين والشين</text>
+  <text x="1240" y="525" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تتدرب الصفحة على رسم حرفي السين والشين في خط الرقعة ومحاكاة كلمات من الأبيات.</text>
+  <text x="1240" y="568" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• كما تدرّب على الفرق بين الرقعة والنسخ في بعض الكلمات.</text>
+  <text x="1240" y="735" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#0f766e">التعبير: الرسالة الشخصية</text>
+  <text x="1240" y="790" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• رسالة تهنئة لصديق فاز في مسابقة — مع عناصر الرسالة: التاريخ، الجهة، المقدمة، الموضوع، الخاتمة.</text>
+</svg>

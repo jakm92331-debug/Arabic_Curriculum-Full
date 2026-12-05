@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="58" font-weight="900" fill="#0f4c81">أعبّر كتابة: الرسالة الشخصية</text>
+  <g filter="url(#s)">
+    <rect x="100" y="160" width="1200" height="640" rx="36" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="235" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">الرسالة الشخصية</text>
+  <text x="1240" y="292" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• كتابة رسالة إلى صديق أخبره فيها عن زيارة إلى المركز الوطني للمتميزين،</text>
+  <text x="1240" y="334" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">  وأتمنى له أن ينضم إليه في المستقبل.</text>
+  <text x="1240" y="410" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">عناصر الرسالة</text>
+  <text x="1240" y="465" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الجهة (المرسِل والمرسَل إليه)</text>
+  <text x="1240" y="505" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• التاريخ</text>
+  <text x="1240" y="545" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• المقدمة</text>
+  <text x="1240" y="585" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الموضوع</text>
+  <text x="1240" y="625" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الخاتمة</text>
+  <text x="1240" y="705" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#475569">يتعلّم الطالب هنا كيف يحوّل الطموح العلمي إلى رسالة مؤثرة موجّهة إلى صديق مقرّب.</text>
+</svg>

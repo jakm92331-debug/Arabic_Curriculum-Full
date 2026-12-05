@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.16"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="58" font-weight="900" fill="#0f4c81">قواعد اللغة والإملاء والخط والتعبير</text>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="150" width="390" height="320" rx="34" fill="#eef2ff"/>
+    <rect x="505" y="150" width="390" height="320" rx="34" fill="#fff7ed"/>
+    <rect x="920" y="150" width="390" height="320" rx="34" fill="#ecfeff"/>
+    <rect x="90" y="510" width="1220" height="320" rx="34" fill="#ffffff"/>
+  </g>
+
+  <text x="430" y="215" text-anchor="end" font-family="Cairo, sans-serif" font-size="34" font-weight="900" fill="#4338ca">قواعد اللغة: الجملة</text>
+  <text x="430" y="275" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• الجملة تفيد معنىً تاماً.</text>
+  <text x="430" y="322" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• تبدأ باسم ← جملة اسمية.</text>
+  <text x="430" y="368" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• تبدأ بفعل ← جملة فعلية.</text>
+  <text x="430" y="420" text-anchor="end" font-family="Cairo, sans-serif" font-size="21" font-weight="700" fill="#475569">أمثلة: الشاطئ ساحر — تعاون الصيادون — التعاون قوة</text>
+
+  <text x="845" y="215" text-anchor="end" font-family="Cairo, sans-serif" font-size="34" font-weight="900" fill="#b45309">الإملاء: الهمزة الأولية</text>
+  <text x="845" y="275" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• همزة القطع: تُكتب وتُلفظ.</text>
+  <text x="845" y="322" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• همزة الوصل: تُكتب ألفاً وتخفّ في الوصل.</text>
+  <text x="845" y="368" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• أمثلة: أريد — أن — إكرامي — امنحني</text>
+  <text x="845" y="420" text-anchor="end" font-family="Cairo, sans-serif" font-size="21" font-weight="700" fill="#475569">ألاحظ الرسم والنطق معاً لأحكم حكماً صحيحاً.</text>
+
+  <text x="1260" y="215" text-anchor="end" font-family="Cairo, sans-serif" font-size="34" font-weight="900" fill="#0f766e">الخط والتعبير</text>
+  <text x="1260" y="275" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• أكتب الجملة بخط واضح مع الحركات.</text>
+  <text x="1260" y="322" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• أستبدل بعض المفردات بأخرى أجمل.</text>
+  <text x="1260" y="368" text-anchor="end" font-family="Cairo, sans-serif" font-size="25" font-weight="800" fill="#334155">• أحافظ على المعنى الأصلي للنص.</text>
+
+  <text x="1245" y="575" text-anchor="end" font-family="Cairo, sans-serif" font-size="34" font-weight="900" fill="#7c3aed">خريطة المهارات في الدرس</text>
+  <text x="1245" y="640" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">1) أفهم النص وأرتب أحداثه وأستنتج مغزاه.</text>
+  <text x="1245" y="688" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">2) أميز بين الاسمية والفعلية من خلال بداية الجملة.</text>
+  <text x="1245" y="736" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">3) أفرق بين همزة القطع والوصل رسماً ونطقاً.</text>
+  <text x="1245" y="784" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">4) أكتب وأعيد الصياغة وأربط اللغة بالحياة العملية.</text>
+  <text x="700" y="895" text-anchor="middle" font-family="Cairo, sans-serif" font-size="28" font-weight="900" fill="#0f172a">السمكة الذهبية ليست شيئاً سحرياً، بل نتيجةُ فكرةٍ جيدةٍ وعملٍ مشتركٍ وصبرٍ جميل.</text>
+</svg>

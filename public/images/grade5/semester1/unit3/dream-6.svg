@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.16"/></filter></defs>
+  <rect width="1400" height="960" fill="#dff4ff"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">حلمي حقيقة — ألعب وأتعلم</text>
+  <g filter="url(#s)">
+    <rect x="100" y="150" width="1200" height="620" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="230" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">تطبيق واقعي</text>
+  <text x="1240" y="285" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">يكتب الطالب فقرة من ثلاثة أسطر عن نشاط الفريق ومشاعره،</text>
+  <text x="1240" y="327" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">مستعملاً أفعالاً مضارعة مرفوعة ومنصوبة ومجزومة.</text>
+  <text x="1240" y="410" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">بحث أسري</text>
+  <text x="1240" y="465" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">أبحث بمساعدة أسرتي عن مسابقات أخرى يكون الغرض منها رعاية المبدعين من المتعلمين.</text>
+  <text x="1240" y="550" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#7c3aed">رسالة الصفحة</text>
+  <text x="1240" y="605" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">الحلم العلمي يحتاج إلى تدريب لغوي وتعبير جيد وثقة بالنفس،</text>
+  <text x="1240" y="647" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">كما يحتاج إلى بيئة مدرسية وأسريّة تفتح أبواب الفرص أمام الموهوبين.</text>
+</svg>

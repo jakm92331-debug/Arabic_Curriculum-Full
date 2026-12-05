@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">الإملاء والخط: الهمزة المتوسطة، والطاء والظاء</text>
+  <g filter="url(#s)">
+    <rect x="100" y="150" width="1200" height="680" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="235" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">الإملاء: الهمزة المتوسطة</text>
+  <text x="1240" y="290" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• ننظر إلى حركة الهمزة وحركة الحرف الذي قبلها، ونكتبها على ما يناسب أقوى الحركتين.</text>
+  <text x="1240" y="332" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أمثلة: مؤثر، تأثر، نشيئة، فائدة، يؤثر، كأس.</text>
+  <text x="1240" y="430" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">الخط: الطاء والظاء</text>
+  <text x="1240" y="485" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• إذا كانتا مفردتين يُكتبان على السطر ويميل عمود كلٍّ منهما قليلاً إلى اليمين.</text>
+  <text x="1240" y="527" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تتدرب الصفحة على محاكاة كلمات من النص، ومقارنة الرقعة بالنسخ.</text>
+</svg>

@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cairo", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-poem: "Amiri", "Scheherazade New", "Cairo", serif;
+
+  --color-sand-50: #fffaf2;
+  --color-sand-100: #fdf1e3;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-pop: pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  --animate-shine: shine 8s linear infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(2deg);
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-sand-50);
+    color: #1e1b4b;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(139, 92, 246, 0.16), transparent 42%),
+      radial-gradient(circle at 88% 4%, rgba(20, 184, 166, 0.16), transparent 40%),
+      radial-gradient(circle at 78% 92%, rgba(251, 191, 36, 0.18), transparent 45%),
+      radial-gradient(circle at 8% 88%, rgba(244, 114, 182, 0.14), transparent 42%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(139, 92, 246, 0.25);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    line-height: 1.55;
+  }
+}
+
+@layer utilities {
+  .font-poem {
+    font-family: var(--font-poem);
+  }
+
+  .card-soft {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 22px 55px -28px rgba(49, 46, 129, 0.45);
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(14px) saturate(140%);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-text {
+    background-image: linear-gradient(120deg, #7c3aed, #db2777, #f59e0b, #0d9488, #7c3aed);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: var(--animate-shine);
+  }
+
+  .pattern-arabic {
+    background-image:
+      linear-gradient(45deg, rgba(124, 58, 237, 0.08) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(13, 148, 136, 0.08) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgba(245, 158, 11, 0.09) 75%),
+      linear-gradient(-45deg, transparent 75%, rgba(219, 39, 119, 0.08) 75%);
+    background-size: 26px 26px;
+  }
+
+  .ornament-divider {
+    height: 6px;
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      #7c3aed 12%,
+      #db2777 30%,
+      #f59e0b 50%,
+      #0d9488 70%,
+      #7c3aed 88%,
+      transparent
+    );
+    border-radius: 999px;
+  }
+
+  .verse-frame {
+    background-image:
+      linear-gradient(180deg, rgba(255, 252, 246, 0.96), rgba(253, 246, 232, 0.96));
+    border-inline-start: 4px solid #b45309;
+  }
+
+  .scrollbar-slim::-webkit-scrollbar {
+    height: 6px;
+    width: 6px;
+  }
+
+  .scrollbar-slim::-webkit-scrollbar-thumb {
+    background: rgba(124, 58, 237, 0.35);
+    border-radius: 999px;
+  }
+
+  .animate-float {
+    animation: var(--animate-float);
+  }
+
+  .animate-pop {
+    animation: var(--animate-pop);
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    background-image: none !important;
+  }
+
+  .card-soft {
+    box-shadow: none !important;
+  }
+}

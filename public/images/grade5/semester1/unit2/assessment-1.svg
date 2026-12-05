@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#eefdf7"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2563eb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1e293b" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1400" height="980" fill="url(#bg)"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">تقويم الوحدة الثانية</text>
+  <text x="700" y="132" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="700" fill="#475569">مراجعة شاملة: الجمل الاسمية والفعلية، الفعل الماضي، التاء المبسوطة والمربوطة</text>
+  <g filter="url(#shadow)">
+    <rect x="110" y="185" width="1180" height="180" rx="34" fill="white"/>
+    <rect x="110" y="185" width="1180" height="16" rx="16" fill="url(#blue)"/>
+    <text x="1190" y="255" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#0f766e">1) أميّز العبارة الصحيحة وأصحّح الخطأ</text>
+    <text x="1180" y="305" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• التاء المبسوطة هي التي لا يتغير لفظها عند الوقف عليها.</text>
+    <text x="1180" y="345" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• لتحويل الجملة الفعلية إلى اسمية نُقدّم الفاعل على الفعل.</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="110" y="405" width="1180" height="210" rx="34" fill="white"/>
+    <rect x="110" y="405" width="1180" height="16" rx="16" fill="#f59e0b"/>
+    <text x="1190" y="476" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#b45309">2) أضبط الجملة وأكمل بالخبر المناسب</text>
+    <text x="1180" y="528" text-anchor="end" font-family="Cairo, sans-serif" font-size="28" font-weight="800" fill="#dc2626">العِلْمُ مرفوعٌ في سماءِ الوطنِ.</text>
+    <text x="1180" y="572" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الصفُّ ...    • الملعبُ ...    • السباحةُ ...</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="110" y="655" width="1180" height="195" rx="34" fill="white"/>
+    <rect x="110" y="655" width="1180" height="16" rx="16" fill="#8b5cf6"/>
+    <text x="1190" y="725" text-anchor="end" font-family="Cairo, sans-serif" font-size="32" font-weight="900" fill="#6d28d9">3) أكمّل الجدول وأكتب حواراً</text>
+    <text x="1180" y="778" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أضداد: الاصطناعي / تقليدي / أمام</text>
+    <text x="1180" y="820" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• حوار بين الذكاء الاصطناعي والعقل البشري باستعمال جمل اسمية وفعلية.</text>
+  </g>
+  <text x="700" y="930" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#7c3aed">منصة اللغة العربية — إعداد المهندس سومر شاهين 0930215022</text>
+</svg>
