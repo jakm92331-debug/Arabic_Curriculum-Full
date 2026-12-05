@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#f8fbff"/><stop offset="100%" stop-color="#eefdf7"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1e293b" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1400" height="960" fill="url(#bg)"/>
+  <text x="700" y="92" text-anchor="middle" font-family="Cairo, sans-serif" font-size="60" font-weight="900" fill="#0f4c81">العلماء الصغار</text>
+  <rect x="120" y="145" width="360" height="96" rx="28" fill="#2f86c5" filter="url(#s)"/>
+  <text x="300" y="205" text-anchor="middle" font-family="Cairo, sans-serif" font-size="32" font-weight="800" fill="white">كيف يبدو بنا الحاضر أجمل؟</text>
+  <g filter="url(#s)">
+    <rect x="80" y="330" width="570" height="260" rx="28" fill="#ffffff" stroke="#0c4a6e" stroke-width="6"/>
+    <rect x="750" y="330" width="570" height="260" rx="28" fill="#ffffff" stroke="#0c4a6e" stroke-width="6"/>
+  </g>
+  <text x="610" y="385" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">الصورة الأولى</text>
+  <text x="610" y="435" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">أطفال يقرأون ويبحثون في المكتبة.</text>
+  <text x="610" y="478" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">كتاب مفتوح، أوراق، أسئلة، شغف بالتعلّم.</text>
+  <text x="610" y="521" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">المشهد يرمز إلى أن القراءة بداية العلم.</text>
+  <text x="1280" y="385" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">الصورة الثانية</text>
+  <text x="1280" y="435" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">تلميذان في المختبر يجربان ويقيسان ويستكشفان.</text>
+  <text x="1280" y="478" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">المشهد يرمز إلى انتقال العلم من الكتاب إلى التجربة.</text>
+  <text x="700" y="700" text-anchor="middle" font-family="Cairo, sans-serif" font-size="34" font-weight="900" fill="#0f4c81">الرابط بين الصورتين: العلم والبحث والتجربة وصناعة المستقبل</text>
+  <text x="700" y="770" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#475569">هذا الدرس يدعو الطالب إلى أن يكون باحثاً صغيراً، محباً للكتاب، واثقاً من أثر العلم في بناء الوطن.</text>
+</svg>

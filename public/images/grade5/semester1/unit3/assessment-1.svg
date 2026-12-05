@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.16"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fbff"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">تقويم الوحدة الثالثة</text>
+  <g filter="url(#s)">
+    <rect x="100" y="150" width="1200" height="660" rx="36" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="225" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">بداية التقويم</text>
+  <text x="1240" y="282" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أرسم عقارب الساعة عند البدء والانتهاء.</text>
+  <text x="1240" y="324" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أسترجع ما خرجت به من دروس الوحدة:</text>
+  <text x="1240" y="366" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">نصف برتقالة — العلماء الصغار — حلمي حقيقة — الخط العربي.</text>
+  <text x="1240" y="460" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">مراجعة سريعة</text>
+  <text x="1240" y="515" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استخرج اسم فاعل.</text>
+  <text x="1240" y="557" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استخرج اسم مفعول.</text>
+  <text x="1240" y="599" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استخرج حرفاً ناصباً.</text>
+  <text x="1240" y="641" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أستكمل عناصر الرسالة الشخصية.</text>
+  <text x="1240" y="683" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• أكتب كلمات تحوي همزة متوسطة على صورتها الصحيحة.</text>
+</svg>

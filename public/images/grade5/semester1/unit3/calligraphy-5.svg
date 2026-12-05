@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">أعبّر كتابة: الموضوع</text>
+  <g filter="url(#s)">
+    <rect x="100" y="150" width="1200" height="680" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="235" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">خطوات كتابة موضوع</text>
+  <text x="1240" y="290" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• المقدمة: تمهيد يربط بالموضوع ويجذب القارئ.</text>
+  <text x="1240" y="332" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• العرض: أفكار مرتبة، وكل فكرة في جملة تناسبها شروح وتوضيح.</text>
+  <text x="1240" y="374" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الخاتمة: خلاصة الأفكار مع لمسة رأي شخصي.</text>
+  <text x="1240" y="458" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">قواعد التنظيم</text>
+  <text x="1240" y="513" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• كتابة مسودة أولى، ثم مراجعتها لغوياً ونحوياً وإملائياً.</text>
+  <text x="1240" y="555" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استعمال علامات الترقيم في مواضعها.</text>
+  <text x="1240" y="597" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استخدام أدوات الربط بين الأفكار، وترك فراغات منظمة بين الأجزاء.</text>
+</svg>

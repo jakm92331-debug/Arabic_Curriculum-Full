@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="58" font-weight="900" fill="#0f4c81">حلمي حقيقة — من الحلم إلى المنصّة</text>
+  <g filter="url(#s)">
+    <rect x="90" y="170" width="1220" height="690" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1230" y="245" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">معجم الكلمات</text>
+  <text x="1230" y="300" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• التميّز: التفوق على الآخرين في أمر معين.</text>
+  <text x="1230" y="340" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الإبداع: الابتكار والإجادة في العمل.</text>
+  <text x="1230" y="380" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• الطموح: الأمل المصحوب بالسعي إلى الأمجاد والمراتب العليا.</text>
+  <text x="1230" y="470" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">الفهم القرائي</text>
+  <text x="1230" y="525" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• كلمات تنتمي إلى مجال العلم.</text>
+  <text x="1230" y="565" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• مراحل المرور في الأولمبياد العلمي.</text>
+  <text x="1230" y="605" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• العلاقة بين الجهد والاجتهاد وبين تحقيق الحلم.</text>
+  <text x="1230" y="645" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• مشاعر: الأمل والاعتزاز بالمستقبل والعلم والوطن.</text>
+  <text x="1230" y="735" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#475569">الدرس يدرب الطالب على تحويل الحلم الشخصي إلى خطة واضحة ومسارٍ علميٍّ جاد.</text>
+</svg>

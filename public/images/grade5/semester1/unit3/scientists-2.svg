@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <rect x="90" y="70" width="1220" height="110" rx="34" fill="#dbeafe" filter="url(#s)"/>
+  <text x="700" y="125" text-anchor="middle" font-family="Cairo, sans-serif" font-size="52" font-weight="900" fill="#0f4c81">لوحة الأبيات الرئيسة — العلماء الصغار</text>
+  <g filter="url(#s)">
+    <rect x="100" y="230" width="1200" height="610" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1230" y="310" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">تسمو للأقمار وتعلو — للنورِ، ويهدينا العقلُ</text>
+  <text x="1230" y="370" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">ننهل علماً لا نتوانى — كلا لن يعلينا الجهلُ</text>
+  <text x="1230" y="430" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">نبحث في أيةِ مشكلةٍ — وسريعاً يأتينا الحلُّ</text>
+  <text x="1230" y="490" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">نُدارس في جدٍّ ونشاطٍ — نعمَ القولُ، ونعمَ الفعلُ</text>
+  <text x="1230" y="580" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">تتحدّى المجهولَ وتمضي — لا تخشى أبداً أن تفشلُ</text>
+  <text x="1230" y="640" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">ما دمنا ندرسُ خطوتَنا — وسواعدُنا أنْ تعملُ</text>
+  <text x="1230" y="700" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">ندركُ بالأرقامِ علوماً — ونهندسُ علمَ المستقبلِ</text>
+  <text x="1230" y="760" text-anchor="end" font-family="Amiri, serif" font-size="30" font-weight="700" fill="#111827">فينا يزهو الوطنُ الأغلى — وبنا يغدو الحاضرُ أجملُ</text>
+  <text x="700" y="880" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#7c3aed">قصيدة تربوية تحثّ على العلم والجدّ وبناء الوطن</text>
+</svg>

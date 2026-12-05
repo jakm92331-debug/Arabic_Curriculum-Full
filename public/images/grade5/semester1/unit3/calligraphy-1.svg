@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fbff"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="58" font-weight="900" fill="#0f4c81">الخط العربي</text>
+  <text x="700" y="132" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="700" fill="#475569">من روعة الحرف إلى جمال الفن والكتابة</text>
+  <g filter="url(#s)">
+    <rect x="90" y="180" width="1220" height="650" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="255" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">تمهيد الدرس</text>
+  <text x="1240" y="310" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">الخط العربي فنّ أصيل ارتبط بجمال العربية وتاريخها.</text>
+  <text x="1240" y="352" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">الخطاط يبدأ من الجهة المناسبة، ويستخدم أدوات دقيقة، ويحوّل الحرف إلى لوحة.</text>
+  <text x="1240" y="435" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">أفكار البداية</text>
+  <text x="1240" y="490" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تسمية اللغة التي يكتب بها الخطاط</text>
+  <text x="1240" y="530" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تحديد جهة البدء في الكتابة</text>
+  <text x="1240" y="570" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• عدّ الأدوات المستعملة في صناعة الخط الجميل</text>
+</svg>

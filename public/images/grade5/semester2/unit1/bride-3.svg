@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960">
+  <defs><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.15"/></filter></defs>
+  <rect width="1400" height="960" fill="#f8fafc"/>
+  <text x="700" y="88" text-anchor="middle" font-family="Cairo, sans-serif" font-size="56" font-weight="900" fill="#0f4c81">عروس البادية — الفهم القرائي</text>
+  <g filter="url(#s)">
+    <rect x="90" y="150" width="1220" height="680" rx="38" fill="#ffffff"/>
+  </g>
+  <text x="1240" y="230" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#b45309">معجم ومعنى</text>
+  <text x="1240" y="285" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• مفرد الأجداد: الجدّ</text>
+  <text x="1240" y="327" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• جمع ملحمة: ملاحم</text>
+  <text x="1240" y="369" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• مرادف اعبري: مُرّي / سيري / اجتازي</text>
+  <text x="1240" y="451" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#0f766e">تحليل النص</text>
+  <text x="1240" y="506" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تحديد الأماكن الواردة في القصيدة.</text>
+  <text x="1240" y="548" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• استنتاج الصفات المميزة للمدينة تدمر.</text>
+  <text x="1240" y="590" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• بيان معنى التعبير: «ملءَ العين، ملءَ الرؤى».</text>
+  <text x="1240" y="632" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">• تمييز الحقيقة والرأي والخيال في عبارات النص.</text>
+  <text x="1240" y="714" text-anchor="end" font-family="Cairo, sans-serif" font-size="30" font-weight="900" fill="#7c3aed">خلاصة الفهم</text>
+  <text x="1240" y="769" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#334155">القصيدة تجعل من تدمر ذاكرةً حيةً، وتربط بين المجد القديم وحاضر الأجيال القادمة.</text>
+</svg>

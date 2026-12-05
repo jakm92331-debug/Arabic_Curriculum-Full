@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#f8fbff"/><stop offset="100%" stop-color="#eefdf7"/></linearGradient>
+    <linearGradient id="orange" x1="0" x2="1"><stop offset="0%" stop-color="#fb923c"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+    <linearGradient id="green" x1="0" x2="1"><stop offset="0%" stop-color="#84cc16"/><stop offset="100%" stop-color="#22c55e"/></linearGradient>
+    <linearGradient id="blue" x1="0" x2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2563eb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1e293b" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="1400" height="980" fill="url(#bg)"/>
+  <text x="700" y="90" text-anchor="middle" font-family="Cairo, sans-serif" font-size="54" font-weight="900" fill="#0f4c81">فهرس الصف الخامس — الفصل الثاني</text>
+  <text x="700" y="132" text-anchor="middle" font-family="Cairo, sans-serif" font-size="24" font-weight="700" fill="#475569">الوحدات والدروس كما ستظهر في المنصة التعليمية</text>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="190" width="1220" height="220" rx="34" fill="#fff7ed"/>
+    <rect x="90" y="190" width="1220" height="18" rx="18" fill="url(#orange)"/>
+    <text x="1210" y="260" text-anchor="end" font-family="Cairo, sans-serif" font-size="38" font-weight="900" fill="#9a3412">الوحدة الأولى: العلم والأدب</text>
+    <text x="1210" y="318" text-anchor="end" font-family="Cairo, sans-serif" font-size="26" font-weight="800" fill="#334155">• عروس البادية — قواعد: الفاعل والمفعول به — إملاء: الألف اللينة</text>
+    <text x="1210" y="358" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#475569">• أفاميا • معرض دمشق الدولي</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="450" width="1220" height="220" rx="34" fill="#f7fee7"/>
+    <rect x="90" y="450" width="1220" height="18" rx="18" fill="url(#green)"/>
+    <text x="1210" y="520" text-anchor="end" font-family="Cairo, sans-serif" font-size="38" font-weight="900" fill="#166534">الوحدة الثانية: أنا شاميّة</text>
+    <text x="1210" y="578" text-anchor="end" font-family="Cairo, sans-serif" font-size="26" font-weight="800" fill="#334155">• وطن العصافير • دروس من الحياة • أبناء الحياة</text>
+    <text x="1210" y="618" text-anchor="end" font-family="Cairo, sans-serif" font-size="24" font-weight="800" fill="#475569">تُضاف تباعاً مع شرحها وقواعدها وإملائها وإعراباتها.</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="710" width="1220" height="180" rx="34" fill="#eff6ff"/>
+    <rect x="90" y="710" width="1220" height="18" rx="18" fill="url(#blue)"/>
+    <text x="1210" y="780" text-anchor="end" font-family="Cairo, sans-serif" font-size="38" font-weight="900" fill="#1d4ed8">الوحدة الثالثة: أقمار حولنا</text>
+    <text x="1210" y="838" text-anchor="end" font-family="Cairo, sans-serif" font-size="26" font-weight="800" fill="#334155">• القمر • أولمبياد الدمشقي • القوة العربية</text>
+  </g>
+</svg>
